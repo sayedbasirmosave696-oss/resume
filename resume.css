@@ -1,0 +1,66 @@
+
+.heading {
+    font-size: 60px;
+    text-align: center;
+    padding: 150px;
+    border-bottom: 3px solid green;
+}
+.paragraph {
+    font-size: 60px;
+    padding: 10px;
+    margin-bottom: 10px;
+     margin-left: 100px;
+} 
+.head {
+     border-bottom: 3px solid green;
+}
+.phone {
+    font-size: 40px;
+    display: flex;
+    gap: 500px;
+    right: -60px;  
+    margin-left: 100px;   
+}
+.pho {
+  border-bottom: 3px solid green;
+}
+.education .edu {
+    display: flex;
+    font-size: 40px;
+    margin-left: 100px;
+}
+.edu {
+    gap: 350px;
+}
+.skills {
+    font-size: 40px;
+    gap: 80px;
+    margin-left: 100px;
+        
+}
+.ski {
+    display: flex;
+    flex-direction: column;
+    margin-left: 500px;
+}
+.experience {
+    font-size: 40px;
+    /* gap: 80px; */
+    margin-left: 100px;    
+}
+.exp {
+    display: flex;
+    flex-direction: column;
+}
+.july {
+    font-size: 40px;
+    gap: 80px;
+    margin-left: 100px;
+}
+.h1 {
+    font-size: 60px;
+    margin-left: 100px;
+}
+.jul {
+    margin-left: 500px;
+}
